@@ -1,6 +1,8 @@
 # BTC Trend Race Bot — cbBTC/USDC on 1-minute bars
 
-![Competition](https://make.fun/badge/btc-race-24h-20261130-0200.svg)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/Kopler12/kopler-btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/Kopler12/kopler-btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 A trading bot for the [make.fun competition "Race a BTC trading bot live for 24 hours"](https://make.fun/bounty/btc-race-24h-20261130-0200): it trades Coinbase Wrapped BTC (cbBTC) against USDC, minute by minute, on 1-minute on-chain bars from an Orca Whirlpool pool, starting with $1,000 of paper money. Orders decided on one bar fill at the next bar's open, so the bot works with a 60-second reaction lag, not as a high-frequency trader.
 
@@ -23,3 +25,5 @@ Grade it locally with the kit:
 ```sh
 node cli/makefun.mjs grade-local --kit <kit dir> --bot <this repo> --driver process
 ```
+
+Entered on [make.fun](https://make.fun/?ref=3t08f211&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
